@@ -1,25 +1,42 @@
 {
-    "title": "Speak",
-    "url": "https://github.com/NeonGeckoCom/skill-speak",
+    "title": "neon-skill-speak",
+    "icon": "https://raw.githack.com/FortAwesome/Font-Awesome/master/svgs/solid/bullhorn.svg",
     "summary": "Have Neon repeat whatever you want",
-    "short_description": "Have Neon repeat whatever you want",
     "description": "Turn Neon into a parrot.  Speak a phrase and listen to it repeated in Mycroft's selected voice.",
     "examples": [
         "Say Goodnight, Gracie.",
         "Repeat I can say anything you'd like!"
     ],
-    "desktopFile": false,
-    "warning": "",
-    "systemDeps": false,
+    "credits": [
+        "Neongecko"
+    ],
+    "categories": [
+        "Entertainment"
+    ],
+    "tags": [],
+    "category": "Entertainment",
+    "package_name": "neon-skill-speak",
+    "pip_spec": "neon-skill-speak",
+    "license": "BSD-3-Clause",
+    "author": "Neongecko",
+    "version": "2.0.4a1",
+    "url": "https://github.com/NeonGeckoCom/skill-speak",
+    "skill_id": "skill-speak.neongeckocom=skill_speak:SpeakSkill",
+    "skillname": "skill-speak",
+    "authorname": "NeonGeckoCom",
+    "name": "neon-skill-speak",
     "requirements": {
         "python": [
             "neon-utils~=1.12",
-            "ovos-workshop~=0.0,>=0.0.15",
-            "ovos_utils~=0.0, >=0.0.28"
+            "ovos_utils~=0.0, >=0.0.28",
+            "ovos-workshop~=0.0,>=0.0.15"
         ],
         "system": {},
         "skill": []
     },
+    "desktopFile": false,
+    "warning": "",
+    "systemDeps": false,
     "incompatible_skills": [],
     "platforms": [
         "i386",
@@ -29,23 +46,6 @@
         "arm"
     ],
     "branch": "master",
-    "license": "BSD-3-Clause",
-    "icon": "https://raw.githack.com/FortAwesome/Font-Awesome/master/svgs/solid/bullhorn.svg",
-    "category": "Entertainment",
-    "categories": [
-        "Entertainment"
-    ],
-    "tags": [
-        "speak",
-        "say",
-        "repeat",
-        "system"
-    ],
-    "credits": [
-        "Mycroft AI",
-        "NeonDaniel"
-    ],
-    "skillname": "skill-speak",
-    "authorname": "NeonGeckoCom",
-    "foldername": null
+    "foldername": null,
+    "short_description": "Have Neon repeat whatever you want"
 }
